@@ -596,3 +596,43 @@ footer {
         transform-origin: bottom left; /* Start growing from the left */
     }
 }
+/* Media query for mobile phones */
+@media screen and (max-width: 600px) {
+    .product-grid {
+        display: grid;
+        /* This creates exactly 2 columns of equal width */
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px; /* Adjust spacing between items */
+        padding: 10px;
+    }
+
+    /* Optional: Limit to exactly 4 items (2x2) */
+    .product-grid > div:nth-child(n+5) {
+        display: none;
+    }
+   /* 1. Ensure the wrapper allows only 2 items to show */
+    .slider-wrapper {
+        overflow: hidden !important;
+        width: 100% !important;
+    }
+
+    /* 2. Set the track to a flex layout to keep items in a row */
+    .slider-track {
+        display: flex !important;
+        gap: 10px !important;
+        transition: transform 0.5s ease-in-out; /* Smooth sliding */
+    }
+
+    /* 3. Force each item to be 50% width (minus the gap) */
+    .slider-item {
+        flex: 0 0 calc(50% - 5px) !important; 
+        min-width: calc(50% - 5px) !important;
+        box-sizing: border-box;
+    }
+
+    /* 4. Keep the buttons visible so they can still slide */
+    .slider-btn {
+        display: block !important;
+        z-index: 10;
+    }
+}
