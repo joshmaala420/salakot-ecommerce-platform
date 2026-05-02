@@ -1,0 +1,598 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffff;
+}
+.logo-container{
+    display: flex;
+    gap: 5px;
+}
+.logo{
+    font-size: 50px;
+    font-family: "Honk", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-palette: --custom-vibe;
+    font-variation-settings:
+        "MORF" 15,
+        "SHLN" 50;
+}
+@font-palette-values --custom-vibe {
+    font-family: "Honk";
+    base-palette: 7;
+}
+.logo-img{
+    height: 70px;
+    width: 80px;
+    filter: invert(1);
+}
+.main-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    background-color: #ffff;
+    border-bottom: 4px solid black;
+    color: white;
+}
+.nav-menu{
+    position: absolute;
+    top: 100px;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: #1a1a1a;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+}
+.nav-menu.active{
+    opacity: 0.8;
+    visibility: visible;
+    transform: translateY(0);
+}
+.nav-menu ul{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    list-style: none;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-menu ul li a{
+    text-decoration: none;
+    color: #ffff;
+}
+.menu-toggle{
+    background: transparent;
+    border: none;
+    color: rgb(14, 13, 13);
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0;
+}
+.collections-divider {
+    padding: 80px 0 40px 0; /* Spacing above and below the title */
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.blog-header {
+    padding: 80px 0 20px 0; /* Spacing above the title */
+    background-color: #fff; /* Matching the blog section's background */
+    text-align: center;
+}
+
+.section-title {
+    font-size: 48px; /* Large and impactful */
+    text-transform: uppercase;
+    font-weight: 900; /* Extra bold */
+    letter-spacing: 4px; /* Space between letters for a premium look */
+    color: #000;
+    margin: 0;
+}
+.main-container{
+    height: 70vh;
+    width: 100%;
+    margin-top: 50px;
+    background-image: url(img/grafitti3.png);
+    /* 1. Setup Flexbox */
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    /* Centers horizontally */
+    justify-content: flex-end; /* Pushes content to the bottom */
+    
+    /* 2. Add some padding so it's not touching the very edge */
+    padding-bottom: 50px;
+}
+.shop-btn {
+    padding: 15px 40px;
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-transform: uppercase;
+}
+
+.shop-btn:hover {
+    background-color: white;
+    color: black;
+}
+.footer-logo {
+    width: 150px;
+    filter: invert(1); /* Keeps your logo black */
+    margin-bottom: 20px;
+}
+
+.newsletter h2 {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+}
+
+.subscribe-form input {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+}
+
+.subscribe-form button {
+    padding: 0 30px;
+    background-color: #fff;
+    border: none;
+    border-left: 1px solid #ccc;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Main Black Footer */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    gap: 150px; /* Space between Service and Support */
+    margin-bottom: 60px;
+}
+
+.footer-column h3 {
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #888;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: flex-start;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 18px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns on desktop */
+    gap: 40px 20px; /* Space between cards */
+    padding: 0 40px 80px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.product-card {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Subtle lift on hover */
+}
+
+.product-image {
+    position: relative;
+    background-color: #f9f9f9; /* Light gray background like the reference */
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.product-image img {
+    width: 100%;
+    height: auto;
+    mix-blend-mode: multiply; /* Helps transparent shirt images blend in */
+}
+
+.discount-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #d9534f; /* Red tag */
+    color: white;
+    padding: 2px 8px;
+    font-size: 11px;
+    border-radius: 20px;
+}
+
+.product-info h3 {
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-size: 14px;
+    color: #d9534f;
+    font-weight: bold;
+}
+
+.old-price {
+    color: #888;
+    text-decoration: line-through;
+    font-weight: normal;
+    margin-right: 5px;
+}
+.view-all-container {
+    display: flex;
+    justify-content: center; /* Centers the button horizontally */
+    align-items: center;
+    padding: 20px 0 80px; /* Space above and below the button */
+    background-color: #fff;
+}
+
+.view-all-btn {
+    background-color: #000;
+    color: #fff;
+    padding: 12px 60px; /* Wide button look */
+    border: 2px solid #000;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.view-all-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+.headwear-section {
+    padding: 60px 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+.slider-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 50px;
+}
+
+.slider-wrapper {
+    overflow: hidden; /* Hides the items that don't fit */
+    width: 100%;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    gap: 20px;
+}
+
+.slider-item {
+    min-width: calc(25% - 15px); /* Shows 4 items at a time */
+}
+
+/* Slider Buttons */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #000;
+    color: #fff;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 18px;
+}
+
+.prev { left: 0; }
+.next { right: 0; }
+
+.slider-btn:hover { background: #444; }
+.view-more-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px; /* Space between the slider and the button */
+}
+
+.view-more-btn {
+    background-color: black;
+    color: #ffff;
+    padding: 10px 50px;
+    border: 2px solid #000;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.view-more-btn:hover {
+    background-color: #ffff;
+    color: #000;
+}
+.blog-section {
+    padding: 100px 40px;
+    background-color: #ffff;
+}
+
+.blog-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 20px 20px 0px #000; /* Sharp retro shadow */
+    border: 1px solid #000;
+}
+
+/* Left Side: Image */
+.blog-image {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    min-height: 450px;
+}
+
+.blog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.blog-container:hover .blog-image img {
+    transform: scale(1.05); /* Slow zoom effect on hover */
+}
+
+.blog-date {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #000;
+    color: #fff;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Right Side: Message */
+.blog-content {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.category-tag {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #888;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.blog-content h2 {
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.blog-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.read-more {
+    font-weight: 800;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #000;
+    display: inline-block;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.read-more:hover {
+    letter-spacing: 1px;
+}
+.site-signature {
+    padding: 80px 20px;
+    background-color: #ffff; /* Matching your blog background */
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.est-text {
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 5px; /* Gives it that high-end look */
+    text-transform: uppercase;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.tagline-text {
+    font-size: 13px;
+    font-family: 'Georgia', serif; /* A slight serif touch adds "heritage" feel */
+    font-style: italic;
+    color: #666;
+    letter-spacing: 1px;
+}
+/* Desktop Design Fix */
+@media (min-width: 768px) {
+    /* 1. Hide the hamburger icon on desktop */
+    .section-title {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+    .menu-toggle {
+        display: none;
+    }
+
+    /* 2. Reset the Nav Menu from vertical to horizontal */
+    .nav-menu {
+        position: static;     /* Removes the "floating" mobile position */
+        opacity: 1;           /* Always visible */
+        visibility: visible;  /* Always interactable */
+        transform: none;      /* No sliding animation needed here */
+        background: transparent;
+        width: auto;
+        height: auto;
+    }
+
+    .nav-menu ul {
+        display: flex;        /* Puts the links in a row */
+        flex-direction: row;
+        gap: 30px;            /* Adds space between Home, Shop, etc. */
+    }
+
+    .main-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 40px;
+        background-color: white;
+        border-bottom: 1px solid #ddd;
+    }
+
+    /* Force the Logo and Icons to take up equal space so Nav stays centered */
+    .logo, .header-icons {
+        flex: 1; 
+        display: flex;
+        align-items: center;
+    }
+
+    .header-icons {
+        justify-content: flex-end; /* Pushes icons to the far right */
+        gap: 20px;
+    }
+
+    .nav-menu {
+        flex: 2; /* Gives the nav more room in the middle */
+        display: flex;
+        justify-content: center;
+    }
+
+    .nav-menu ul {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+    }
+
+    .nav-menu ul li a {
+        position: relative; /* Required for the absolute line to anchor to the text */
+        color: black !important;
+        text-transform: uppercase;
+        text-decoration: none;
+        padding: 5px 0;
+    }
+    .header-icons a {
+        color: black;
+        font-size: 18px;
+    }
+    /* Create the sliding line */
+    .nav-menu ul li a::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 2px; /* Thickness of the line */
+        bottom: 0;
+        left: 0;
+        background-color: black; /* Match your brand color */
+        transform: scaleX(0); /* Hide it by default by "shrinking" it to 0 */
+        transform-origin: bottom right; /* Start shrinking toward the right */
+        transition: transform 0.3s ease-out; /* Smooth sliding speed */
+    }
+
+    /* The Hover State: Slide the line in */
+    .nav-menu ul li a:hover::after {
+        transform: scaleX(1); /* Expand to full width */
+        transform-origin: bottom left; /* Start growing from the left */
+    }
+}

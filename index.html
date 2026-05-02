@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Honk:MORF@15&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="img/logo.png" alt="" class="logo-img">
+            <div class="logo">SALAKOT</div>
+        </div>
+
+        <button class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">SHOP</a></li>
+                <li><a href="#">BLOGS</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+        <a href="#"><i class="fas fa-user"></i></a>
+        <a href="#"><i class="fas fa-shopping-cart"></i></a>
+    </div>
+    </header>
+    <section>
+        <div class="main-container">
+            <button class="shop-btn">SHOP NOW</button>
+        </div>
+    </section>
+    <section class="collections-divider">
+        <h2 class="section-title">Collections</h2>
+    </section>
+
+
+    <section class="product-grid">
+    <!-- Item 1 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>CROSS BEARER HOODIE</h3>
+            <p class="price"><span class="old-price">₱2,000.00</span> ₱1,950.00</p>
+        </div>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample2.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample3.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample4.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample5.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample6.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample7.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    <!-- Item 2 -->
+    <div class="product-card">
+        <div class="product-image">
+            <span class="discount-tag">-5%</span>
+            <img src="img/sample8.webp" alt="Product Name">
+        </div>
+        <div class="product-info">
+            <h3>SHARPTONE LONGSLEEVE</h3>
+            <p class="price"><span class="old-price">₱1,000.00</span> ₱950.00</p>
+        </div>
+    </div>
+    
+    
+    <!-- Repeat for more items... -->
+</section>
+<div class="view-all-container">
+    <button class="view-all-btn">View MORE</button>
+</div>
+
+<section class="headwear-section">
+    <h2 class="section-title">Headwear</h2>
+    
+    <div class="slider-container">
+        <!-- Navigation Buttons -->
+        <button class="slider-btn prev" onclick="moveSlider(-1)">&#10094;</button>
+        
+        <div class="slider-wrapper">
+            <div class="slider-track" id="headwearTrack">
+                <!-- Headwear Item 1 -->
+                <div class="product-card slider-item">
+                    <div class="product-image"><img src="img/cap1.webp" alt="Cap"></div>
+                    <div class="product-info"><h3>Signature Cap</h3><p>₱850.00</p></div>
+                </div>
+                <!-- Headwear Item 2 -->
+                <div class="product-card slider-item">
+                    <div class="product-image"><img src="img/cap2.webp" alt="Beanie"></div>
+                    <div class="product-info"><h3>Graffiti Beanie</h3><p>₱750.00</p></div>
+                </div>
+                <!-- Headwear Item 2 -->
+                <div class="product-card slider-item">
+                    <div class="product-image"><img src="img/cap3.webp" alt="Beanie"></div>
+                    <div class="product-info"><h3>Graffiti Beanie</h3><p>₱750.00</p></div>
+                </div>
+                <!-- Headwear Item 2 -->
+                <div class="product-card slider-item">
+                    <div class="product-image"><img src="img/cap4.webp" alt="Beanie"></div>
+                    <div class="product-info"><h3>Graffiti Beanie</h3><p>₱750.00</p></div>
+                </div>
+                <!-- Headwear Item 2 -->
+                <div class="product-card slider-item">
+                    <div class="product-image"><img src="img/cap5.webp" alt="Beanie"></div>
+                    <div class="product-info"><h3>Graffiti Beanie</h3><p>₱750.00</p></div>
+                </div>
+                <!-- Headwear Item 2 -->
+                <div class="product-card slider-item">
+                    <div class="product-image"><img src="img/cap6.webp" alt="Beanie"></div>
+                    <div class="product-info"><h3>Graffiti Beanie</h3><p>₱750.00</p></div>
+                </div>
+                <!-- Add 4-5 more items here to make the slider work -->
+            </div>
+        </div>
+
+        <button class="slider-btn next" onclick="moveSlider(1)">&#10095;</button>
+    </div>
+    <!-- New View More Button -->
+    <div class="view-more-container">
+        <button class="view-more-btn">View More</button>
+    </div>
+</section>
+
+<section class="blog-header">
+    <h2 class="section-title">Blogs</h2>
+</section>
+
+<section class="blog-section">
+    <div class="blog-container">
+        <!-- Image Side -->
+        <div class="blog-image">
+            <img src="img/bg23.jpg" alt="Streetwear Editorial">
+            <div class="blog-date">MAY 2026</div>
+        </div>
+
+        <!-- Content Side -->
+        <div class="blog-content">
+            <span class="category-tag">Editorial</span>
+            <h2>SALAKOT 'D' TAAL</h2>
+            <p>
+                Dive into the inspiration behind our latest "SALAKOT" 
+                collection. From the historic streets of Taal to the digital
+                canvas, we explore Vintage
+                Headwear into modern, high-end streetwear. Our latest drop 
+                fuses local identity with premium apparel and caps, built
+                for the culture.
+            </p>
+            <a href="#" class="read-more">Read Full Story <span>&rarr;</span></a>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Final Brand Signature -->
+<div class="site-signature">
+    <div class="signature-content">
+        <p class="est-text">SALAKOT® / EST. 2020</p>
+        <p class="tagline-text">Rooted in the heritage of Taal. Crafted for the modern street.</p>
+    </div>
+</div>
+
+
+    <!-- Black Footer Section -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Service</h3>
+            <ul>
+                <li><a href="#">Stores</a></li>
+                <li><a href="#">Careers</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Support</h3>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Shipping and Returns</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms Of Use</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+    </div>
+</footer>
+
+
+ <script src="app.js"></script>
+</body>
+</html>
